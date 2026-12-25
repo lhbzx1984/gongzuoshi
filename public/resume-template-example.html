@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>自定义简历模板示例</title>
+<style>
+@page { margin: 14mm; }
+body { margin: 0; font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif; color: #27272a; font-size: 13.5px; line-height: 1.75; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 36px 44px; }
+.header { display: flex; align-items: center; gap: 18px; border-bottom: 3px solid #b45309; padding-bottom: 14px; }
+.header img { width: 74px; height: 74px; border-radius: 50%; object-fit: cover; border: 3px solid #fcd34d; }
+.header h1 { margin: 0; font-size: 24px; letter-spacing: 3px; }
+.header p { margin: 4px 0 0; color: #78716c; font-size: 12.5px; }
+h3 { color: #b45309; border-left: 4px solid #b45309; padding-left: 8px; font-size: 14.5px; margin: 18px 0 8px; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="header">
+    <img src="{{头像URL}}" alt="">
+    <div>
+      <h1>{{姓名}}</h1>
+      <p>{{手机}} | {{邮箱}} | {{专业}} {{年级}}级 {{班级}}</p>
+    </div>
+  </div>
+
+  <h3>个人概述</h3>
+  {{个人概述}}
+
+  <h3>教育背景</h3>
+  <div><strong>{{学校}}</strong> · {{专业}}（{{在校时间}}，学号 {{学号}}）</div>
+
+  <h3>技能特长</h3>
+  {{技能标签}}
+
+  <h3>实践经历</h3>
+  {{实践经历}}
+
+  <h3>项目经历</h3>
+  {{项目经历}}
+
+  <h3>荣誉奖项</h3>
+  {{荣誉奖项}}
+
+</div>
+</body>
+</html>

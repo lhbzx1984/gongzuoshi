@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local backups & tool state
+.next.bak-*/
+.workbuddy/
+.zcode/
+*.log
